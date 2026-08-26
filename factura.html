@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Factura de compra BasketZone." />
+  <title>Factura - BasketZone</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    @media print {
+      nav, .no-print, footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <svg class="logo-ball" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" fill="#c1440e" stroke="#f7f4ee" stroke-width="2"/>
+        <path d="M2 20h36M20 2v36M7 7c8 8 8 18 0 26M33 7c-8 8-8 18 0 26" stroke="#f7f4ee" stroke-width="1.6" fill="none"/>
+      </svg>
+      <h1>Basket<span>Zone</span></h1>
+    </div>
+  </header>
+
+  <nav class="main-nav no-print">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main>
+    <section id="factura-container">
+      <h2>Factura de Compra</h2>
+      <table id="factura-tabla">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="factura-body"></tbody>
+      </table>
+      <p class="carrito-total">Total a Pagar: <span class="monto">$<span id="factura-total">0</span></span></p>
+      <button class="no-print" onclick="window.print()">Imprimir</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">BasketZone</div>
+    <p>Santa Cruz de la Sierra, Bolivia &middot; &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
